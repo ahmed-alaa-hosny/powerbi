@@ -1,0 +1,11 @@
+DepartmentID,DepartmentName,Ward,Beds
+D01,Emergency Department,ED,32
+D02,Intensive Care,ICU,14
+D03,Internal Medicine,Ward A,48
+D04,General Surgery,Ward B,40
+D05,Orthopaedics,Ward C,28
+D06,Paediatrics,Ward D,36
+D07,Obstetrics,Ward E,30
+D08,Cardiology,Ward F,24
+D09,Radiology,Outpatient,0
+D10,Dialysis,Outpatient,12
